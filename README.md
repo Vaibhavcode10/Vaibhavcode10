@@ -1,25 +1,11 @@
 <div align="center">
 
-<img src="./hero.svg" width="100%" alt="Vaibhav, always down to co-build">
+<img src="./banner.svg" width="100%" alt="Vaibhav, full-stack developer working with MongoDB, Express, React, Node, TypeScript and Docker">
 
-<img src="./terminal.svg" width="100%" alt="Terminal introducing Vaibhav: final-year Computer Engineering student, MERN developer, building EduShield">
-
-## 🕹️ Insert coin
+<img src="./about.svg" width="100%" alt="About me: final-year Computer Engineering student, MERN stack, building EduShield, likes full-stack and UI/UX">
 
 <a href="https://vaibhavcode10.github.io/Vaibhavcode10/">
-  <img src="./arcade.svg" width="100%" alt="Play Bug Blaster">
+<img src="./runner.svg" width="100%" alt="Play Bug Jump">
 </a>
-
-## 🐍 My commits, getting eaten
-
-<img src="https://raw.githubusercontent.com/Vaibhavcode10/Vaibhavcode10/output/snake.svg" width="100%" alt="Snake eating my contribution graph">
-
-## ⚡ Loadout
-
-<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,ts,tailwind,git,docker" alt="MongoDB, Express, React, Node.js, TypeScript, Tailwind, Git, Docker">
-
-## 🔥 Streak
-
-<img src="https://streak-stats.demolab.com?user=Vaibhavcode10&theme=synthwave&hide_border=true" alt="GitHub streak">
 
 </div>

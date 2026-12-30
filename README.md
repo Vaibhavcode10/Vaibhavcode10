@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Vaibhav, always down to co-build">
+<img src="./hero.svg" width="100%" alt="Vaibhav, always down to co-build">
 
-<img src="./assets/terminal.svg" width="100%" alt="Terminal introducing Vaibhav: final-year Computer Engineering student, MERN developer, building EduShield">
+<img src="./terminal.svg" width="100%" alt="Terminal introducing Vaibhav: final-year Computer Engineering student, MERN developer, building EduShield">
 
 ## 🕹️ Insert coin
 
 <a href="https://vaibhavcode10.github.io/Vaibhavcode10/">
-  <img src="./assets/arcade.svg" width="100%" alt="Play Bug Blaster">
+  <img src="./arcade.svg" width="100%" alt="Play Bug Blaster">
 </a>
 
 ## 🐍 My commits, getting eaten

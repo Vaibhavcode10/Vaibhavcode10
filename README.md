@@ -1,11 +1,19 @@
-<div align="center">
+<p align="center">
+  <img src="./header.svg" alt="Hi, I'm Vaibhav" width="100%">
+</p>
 
-<img src="./banner.svg" width="100%" alt="Vaibhav, full-stack developer working with MongoDB, Express, React, Node, TypeScript and Docker">
+<p align="center">
+  <em>MERN stack developer with an eye for UI/UX design.</em>
+</p>
 
-<img src="./about.svg" width="100%" alt="About me: final-year Computer Engineering student, MERN stack, building EduShield, likes full-stack and UI/UX">
+<p align="center">
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a> &nbsp;&nbsp;
+  <a href="mailto:YOUR-EMAIL">Email</a> &nbsp;&nbsp;
+  <a href="https://YOUR-PORTFOLIO">Portfolio</a>
+</p>
 
-<a href="https://vaibhavcode10.github.io/Vaibhavcode10/">
-<img src="./runner.svg" width="100%" alt="Play Bug Jump">
-</a>
+<h3 align="center">My Tech Stack</h3>
 
-</div>
+<p align="center">
+  <img src="./footer.svg" alt="JavaScript, React, Node.js, Express, MongoDB, Git, Figma" width="100%">
+</p>

@@ -1,26 +1,25 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:090d16,50:7c3aed,100:06b6d4&height=170&section=header&text=VAIBHAVCODE10&fontSize=46&fontColor=ffffff&animation=twinkling" width="100%" />
+
+<img src="./assets/hero.svg" width="100%" alt="Vaibhav, always down to co-build">
+
+<img src="./assets/terminal.svg" width="100%" alt="Terminal introducing Vaibhav: final-year Computer Engineering student, MERN developer, building EduShield">
+
+## 🕹️ Insert coin
+
+<a href="https://vaibhavcode10.github.io/Vaibhavcode10/">
+  <img src="./assets/arcade.svg" width="100%" alt="Play Bug Blaster">
+</a>
+
+## 🐍 My commits, getting eaten
+
+<img src="https://raw.githubusercontent.com/Vaibhavcode10/Vaibhavcode10/output/snake.svg" width="100%" alt="Snake eating my contribution graph">
+
+## ⚡ Loadout
+
+<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,ts,tailwind,git,docker" alt="MongoDB, Express, React, Node.js, TypeScript, Tailwind, Git, Docker">
+
+## 🔥 Streak
+
+<img src="https://streak-stats.demolab.com?user=Vaibhavcode10&theme=synthwave&hide_border=true" alt="GitHub streak">
+
 </div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&pause=900&color=22D3EE&center=true&vCenter=true&width=560&lines=MERN+%26+TypeScript+Builder;Shipping+Hackathon+%26+Social+Apps;Always+Down+to+Co-Build" alt="Typing SVG" />
-</div>
-
----
-
-### 🎮 Contribution Arcade
-<!-- Replace with your own GitHub Action output (e.g. Platane/snk) using a custom palette -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Vaibhavcode10/Vaibhavcode10/output/github-contribution-grid-snake-dark.svg" alt="Contribution grid animation" />
-</p>
-
-### ⚡ Stack
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,ts,tailwind,git,docker&theme=dark" />
-</p>
-
-### 📈 Stats
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Vaibhavcode10&show_icons=true&theme=radical&hide_border=true&bg_color=090d16" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vaibhavcode10&layout=compact&theme=radical&hide_border=true&bg_color=090d16" />
-</p>

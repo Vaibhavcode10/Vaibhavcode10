@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bug Blaster</title>
+<style>body{margin:0;background:#0d0a1f;color:#fff;font:16px monospace;text-align:center}canvas{max-width:100%;max-height:85vh;touch-action:none;border:2px solid #7c3aed}</style>
+<p>Move with mouse, finger or arrow keys. Shooting is automatic. Click to restart.</p><canvas width="400" height="560"></canvas>
+<script>
+const c=document.querySelector('canvas'),x=c.getContext('2d');let p,s,b,e,t,over,key=0;
+function reset(){p=200;s=0;b=[];e=[];t=0;over=false}
+function move(v){p=Math.max(15,Math.min(385,v))}
+c.onpointermove=c.onpointerdown=v=>{const r=c.getBoundingClientRect();move((v.clientX-r.left)*400/r.width)};
+c.onclick=()=>over&&reset();
+onkeydown=v=>{if(v.key.startsWith('Arrow')){v.preventDefault();key=v.key=='ArrowLeft'?-6:v.key=='ArrowRight'?6:0}if(over&&v.key=='Enter')reset()};
+onkeyup=()=>key=0;
+function loop(){
+ if(!over){t++;move(p+key);if(t%12==0)b.push({x:p,y:510});
+  if(t%Math.max(15,50-(s/5|0))==0)e.push({x:20+Math.random()*360,y:-20,v:1.2+s/80});
+  b.forEach(o=>o.y-=8);e.forEach(o=>o.y+=o.v);
+  e.forEach(o=>b.forEach(h=>{if(!o.d&&!h.d&&Math.abs(o.x-h.x)<18&&Math.abs(o.y-h.y)<18){o.d=h.d=1;s++}}));
+  b=b.filter(o=>!o.d&&o.y>0);e=e.filter(o=>!o.d);if(e.some(o=>o.y>520))over=true}
+ x.clearRect(0,0,400,560);x.textAlign='center';x.font='28px serif';e.forEach(o=>x.fillText('🐛',o.x,o.y));
+ x.fillStyle='#22d3ee';b.forEach(o=>x.fillRect(o.x-2,o.y,4,12));
+ x.fillStyle='#fde047';x.beginPath();x.moveTo(p,510);x.lineTo(p+16,540);x.lineTo(p-16,540);x.fill();
+ x.fillStyle='#fff';x.font='18px monospace';x.fillText('Bugs squashed: '+s,200,24);
+ if(over){x.font='26px monospace';x.fillText('A bug reached prod!',200,270);x.fillText('Click to retry',200,310)}
+ requestAnimationFrame(loop)}
+reset();loop();
+</script>

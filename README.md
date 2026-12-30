@@ -7,9 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="www.linkedin.com/in/vaibhavhoke">LinkedIn</a> &nbsp;&nbsp;
-  <a href="vaibhavhoke.dev@gmail.com">Email</a> &nbsp;&nbsp;
-  <a href=" https://vaibhavhoke.netlify.app/">Portfolio</a>
+ 
 </p>
 
 <h3 align="center">My Tech Stack</h3>
